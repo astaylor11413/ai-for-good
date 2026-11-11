@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Web Song Recognition & Audio Inspector",
+  "version": "1.0.0",
+  "description": "Identifies background tracks and music playing in web videos or audio streams.",
+  "permissions": ["activeTab", "scripting", "audioCapture"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

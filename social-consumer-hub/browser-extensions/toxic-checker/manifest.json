@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Toxic Product & Chemical Safety Scanner",
+  "version": "1.0.0",
+  "description": "Scans e-commerce product pages for harmful chemicals and toxic materials in real time.",
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.amazon.com/*",
+        "https://*.walmart.com/*",
+        "https://*.etsy.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
